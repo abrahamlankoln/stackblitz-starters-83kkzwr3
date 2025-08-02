@@ -1,0 +1,285 @@
+body {
+  font-family: 'Poppins', sans-serif; /* yazı fontları belirlendi*/
+  font-weight: 400; /* font kalınlığı belirlendi */
+  font-style: normal; /* font tipi belirlendi italic vs. */
+}
+
+#wrapper {
+  max-width: 650px; /* maksimum genişliği 650 px yaptık */
+  margin: 0 auto; /* body ile arasına boşluk verip yatayda ortaladık 650px vermezsek tüm satırı kapsar */
+  display: flex; /* containeri flex container yaptık */
+  flex-direction: column; /* tüm child'ları dikeyde dizdik*/
+  row-gap: 1rem; /* tüm child'lar arasına dikeyde 1rem boşluk bıraktık */
+}
+
+header {
+  padding: 1rem 0; /* header'ın kendi sınırına yukardan aşağıdan 1rem boşluk verildi sağdan soldan boşluksuz yapıldı */
+}
+
+header img.logo {
+  height: 25px; /* WitFlix logosu 25px yapıldı */
+}
+
+header .search {
+  gap: 1rem; /* search zil ve profil arasına 1rem boşluk verdik */
+}
+
+header nav {
+  gap: 1rem; /* nav kısmındaki child'lara yani a taglarinin aralarına 1rem boşluk verildi */
+}
+
+.my-flex {
+  display: flex; /* display'mizi flex yaparak bu kısma ve child'larına esneklik sağladık */
+  justify-content: space-between; /* yatayda eşit aralıklarda dağıttık */
+  align-items: center; /* dikeyde merkeze aldık */
+}
+
+a {
+  text-decoration: none; /* tüm a taglarinin dekorasyon'u(çizgi) kaldırıldı*/
+  color: black; /* tüm a taglarinin rengi siyah yapıldı */
+}
+
+header nav a {
+  transition: 0.4s; /* header'in içindeki nav'ın içindeki a taglarine transition yapıldı */
+}
+
+header nav a:hover {
+  color: red; /* 0.4s gecikme ile kırmızı yaspıldı */
+}
+
+header .search {
+  cursor: pointer; /* search kısmındaki ikonların üstüne gelindiğinde imleç değiştirildi */
+}
+
+.hero-content {
+  display: flex; /* containeri flex container yaptık*/
+  flex-direction: column; /* tüm childları dikeyde sıraladık */
+  row-gap: 1rem; /* tüm childlar arasına 1rem boşluk bıraktık */
+  border: 1px solid black; /* borderini çizdik */
+  background-image: url('img/esaretinBedeli.jpg');
+  background-size: cover;
+  color: white;
+}
+
+.hero-content a {
+  /* play now un borderini çizdik  */
+  font-size: 1rem;
+  background-color: red;
+  color: white;
+  padding: 5px 8px; /* içerden boşluk  */
+  border-radius: 0.4rem; /* kenarları yuvarladık*/
+  transition: 0.3s;
+  width: 20%; /* hero-contentin %20 si yapıldı  */
+  margin-top: 0.3rem; /* yukardan 0.3rem boşluk verildi */
+}
+
+.hero-content a:hover {
+  color: red;
+  background-color: white;
+  border: 1px solid red;
+}
+
+.movie-info {
+  display: flex;
+  column-gap: 0.6rem;
+}
+
+.movie-info .age {
+  border: 1px solid red;
+  border-radius: 0.3rem;
+  padding: 0 0.2rem;
+}
+
+main {
+  padding: 3rem 2rem; /* main ksımına yukardan aşağıdan 3rem sağdan soldan 2 rem boşluk */
+}
+
+#popular .item:first-child {
+  background-image: url('img/fightClub.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: red;
+}
+
+#popular .item:nth-child(2) {
+  background-image: url('img/cesurYurek.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: red;
+}
+
+#popular .item:nth-child(3) {
+  background-image: url('img/prestij.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: red;
+}
+
+#recommended .item:nth-child(3) {
+  background-image: url('img/fightClub.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: red;
+}
+
+#recommended .item:nth-child(2) {
+  background-image: url('img/prestij.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: red;
+}
+
+#recommended .item:nth-child(1) {
+  background-image: url('img/cesurYurek.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: red;
+}
+
+.movies .item {
+  /* filmlerin her biri ebeveynin %32 yapıldı*/
+  width: 32%;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.item-content {
+  display: flex; /*flex yaptık*/
+  flex-direction: column; /* sütunda sıraladık*/
+  padding: 1rem 1rem;
+}
+
+.item h3 {
+  margin-bottom: 0.5rem; /* h3 ile item-content(içerik) arasına boşluk verdik*/
+}
+
+.item-detail {
+  font-size: 0.8rem; /* yaş sınırı kısmının yazı kalınlığını belirledik */
+}
+
+.item-detail .age {
+  /* age kısmının çizgisini oluşturduk*/
+  border: 1px solid red;
+  border-radius: 0.3rem;
+  padding: 0 0.2rem;
+}
+
+.item-content a {
+  /* playnow kısmı*/
+  font-size: 0.8rem;
+  background-color: red;
+  color: white;
+  padding: 5px 8px; /* yazı ile kendi sınırı arasına boşluk verdik */
+  border-radius: 0.4rem; /* köşeleri yuvarladık*/
+  transition: 0.3s; /*0,3 saniye geciktirdik*/
+  width: 50%; /* genişliğini item-content in %50 si yaptık */
+  margin-top: 0.3rem; /* a tag i ile yukardan 0,3 rem boşluk*/
+}
+
+.item-content a:hover {
+  /* üstüne geldiğimizde efekt ekledik */
+  background-color: white;
+  color: red;
+  border: 1px solid red;
+}
+
+.movie-header h2 {
+  /* popüler movies 1 rem yapıldı */
+  font-size: 1rem;
+}
+
+.movie-header a {
+  /* view all şekilendirildi */
+  font-size: 0.7rem;
+  color: gray;
+  transition: 0.3s;
+}
+
+.movie-header a:hover {
+  /* view all kırmızı yapıldı imleç geldiği zaman */
+  color: red;
+}
+
+footer {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.my-flex2 {
+  display: flex;
+  flex-direction: column; /* dikeyde sıraladı */
+}
+
+footer .term {
+  font-size: 0.8rem;
+  width: 70%;
+}
+
+footer .apps-logo img {
+  height: 2rem;
+}
+
+footer h4 {
+  margin-top: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+@media (max-width: 650px) {
+  header .search {
+    order: 2;
+  }
+
+  header nav {
+    order: 3;
+    margin: 0 auto;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  #wrapper {
+    padding: 0 1rem;
+  }
+
+  .hero-content {
+    font-size: 0.8rem;
+  }
+
+  .hero-content a {
+    font-size: 0.7rem;
+  }
+
+  .movies {
+    flex-direction: column; /* sütunda sıraladı alt alta dizdi */
+    row-gap: 1rem;
+  }
+
+  .movies .item {
+    width: 100%;
+  }
+
+  .item-content a {
+    width: 25%;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+
+  footer .term {
+    width: 100%;
+  }
+
+  footer .apps-logo {
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+}
